@@ -24,6 +24,8 @@ Check out the courses that we teach.
 | [**Feature engineering for machine learning**](https://www.trainindata.com/p/feature-engineering-for-machine-learning) |  Learn to create new features, impute missing data, encode categorical variables, transform and discretize features and much more. |
 | [**Feature selection for machine learning**](https://www.trainindata.com/p/feature-selection-for-machine-learning) |  Learn to select features using wrapper, filter, embedded and hybrid methods, and build simpler and reliable models. |
 | [**Master Hyperparameter Optimization for Tabular Learning**](https://www.trainindata.com/p/master-hyperparameter-optimization-for-tabular-learning) |  Learn about grid and random search, Bayesian Optimization, Multi-fidelity models, Optuna, Hyperopt, Scikit-Optimize and more. |
+| [**Master Tree Ensemble Models**](https://www.trainindata.com/p/master-tree-ensemble-models) |  Learn how decision trees, random forests, AdaBoost and gradient boosting work, and get the most out of XGBoost, LightGBM and CatBoost. |
+| [**Stacking of Machine Learning Models**](https://www.trainindata.com/p/stacking-machine-learning-models) |  Learn to combine models with voting, averaging, weighting and stacking, evaluate ensembles without data leakage, and use AutoGluon with confidence. |
 | [**Machine learning with imbalanced data**](https://www.trainindata.com/p/machine-learning-with-imbalanced-data) |  Learn about under- and over-sampling, ensemble and cost-sensitive methods and improve the performance of models trained on imbalanced data. |
 | [**Feature engineering for time series forecasting**](https://www.trainindata.com/p/feature-engineering-for-forecasting) |  Learn to create lag and window features, impute data in time series, encode categorical variables and much more, specifically for forecasting. |
 | [**Forecasting with Machine Learning**](https://www.trainindata.com/p/forecasting-with-machine-learning) |  Learn to perform time series forecasting with machine learning models like linear regression, random forests and xgboost. |
@@ -45,13 +47,13 @@ Find out more about machine learning through our books, and have the code at you
 
 The open-source libraries we contribute to.
 
-| Library | About | Sponsor us |
-|---|---|---|
-| [**Feature-engine**](https://github.com/feature-engine/feature_engine) | Multiple transformers for missing data imputation, categorical encoding, variable transformation and discretization, feature creation and more. | [Sponsor us](https://github.com/sponsors/feature-engine) |
-| [**tsfresh**](https://tsfresh.readthedocs.io/en/latest/) | Automatically create features for time series classification. | |
-| [**imbalanced-learn**](https://imbalanced-learn.org/stable/) | Tools for under- and over-sampling and dealing with imbalanced data. | |
-| [**BorutaPy**](https://github.com/scikit-learn-contrib/boruta_py) | Feature selection using Boruta. | |
-| [**Eli5**](https://github.com/eli5-org/eli5) | Tools for machine learning interpretability. | |
+| Library | About |
+|---|---|
+| [**Feature-engine**](https://github.com/feature-engine/feature_engine) | Multiple transformers for missing data imputation, categorical encoding, variable transformation and discretization, feature creation and more. |
+| [**tsfresh**](https://tsfresh.readthedocs.io/en/latest/) | Automatically create features for time series classification. |
+| [**imbalanced-learn**](https://imbalanced-learn.org/stable/) | Tools for under- and over-sampling and dealing with imbalanced data. |
+| [**BorutaPy**](https://github.com/scikit-learn-contrib/boruta_py) | Feature selection using Boruta. |
+| [**Eli5**](https://github.com/eli5-org/eli5) | Tools for machine learning interpretability. |
 
 
 ## Our instructors

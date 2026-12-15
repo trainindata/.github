@@ -65,6 +65,7 @@ Get to know the creators and instructors of our courses.
 | [**Soledad Galli**](https://de.linkedin.com/in/soledad-galli) | Data scientist | 
 | [**Kishan Manani**](https://uk.linkedin.com/in/kishanmanani) | Data scientist | 
 | [**Dalibor Veljkovic**](https://www.linkedin.com/in/dalibor-veljkovic) | Data scientist | 
+| [**Haowei Ting**](https://www.linkedin.com/in/haowei-ting/) | Data scientist | 
 
 
 ## Follow us
@@ -76,9 +77,6 @@ Follow us on social media or through our website to be up to date with our lates
 | [Newsletter](https://tech.trainindata.com/) | We talk about data science, machine learning and how to become a data scientist. |
 | [YouTube](https://www.youtube.com/@TraininData) | We post about data science, machine learning and how to become a data scientist.|
 | [LinkedIn](https://www.linkedin.com/company/trainindata/) | We talk about data science, machine learning and how to become a data scientist. |
-| [BlueSky](https://bsky.app/profile/solegalli.bsky.social) | We post about data science, machine learning and how to become a data scientist.|
-| [Instagram](https://www.instagram.com/soledadgalli_) | We share bite-sized tips on data science and machine learning. |
-| [TikTok](https://www.tiktok.com/@soledadgalli_) | We share bite-sized tips on data science and machine learning. |
 | [Blog](https://www.blog.trainindata.com/) | We write about data science, machine learning, feature engineering and selection and more. |
 
 
